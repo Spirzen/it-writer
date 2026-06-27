@@ -1,0 +1,41 @@
+{
+  "name": "it-writer",
+  "version": "0.1.0",
+  "description": "Редактор технических статей для экосистемы «Вселенная IT» — writer.spirzen.ru",
+  "license": "MIT",
+  "type": "module",
+  "author": "Тагиров Тимур Владиславович",
+  "homepage": "https://writer.spirzen.ru",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Spirzen/it-writer.git"
+  },
+  "scripts": {
+    "dev": "vite --port 4323",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4323"
+  },
+  "dependencies": {
+    "@codemirror/commands": "^6.10.2",
+    "@codemirror/lang-markdown": "^6.5.0",
+    "@codemirror/language-data": "^6.5.2",
+    "@codemirror/state": "^6.5.4",
+    "@codemirror/view": "^6.39.15",
+    "file-saver": "^2.0.5",
+    "marked": "^17.0.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/file-saver": "^2.0.7",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
