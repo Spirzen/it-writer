@@ -26,7 +26,10 @@ export function Toolbar({
   return (
     <header className="toolbar">
       <div className="toolbar-brand">
-        <span className="toolbar-logo">IT Writer</span>
+        <span className="toolbar-logo">
+          <img src="/img/docusaurus.png" alt="" width={28} height={28} decoding="async" />
+          IT Writer
+        </span>
         <span className="toolbar-sub">writer.spirzen.ru</span>
         {dirty && <span className="toolbar-dirty">черновик</span>}
       </div>

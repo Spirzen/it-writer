@@ -19,13 +19,23 @@
 
 .toolbar-brand {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.5rem;
 }
 
 .toolbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
   font-weight: 700;
   color: var(--accent);
+}
+
+.toolbar-logo img {
+  width: 1.75rem;
+  height: 1.75rem;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .toolbar-sub {
