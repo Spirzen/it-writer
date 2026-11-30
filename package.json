@@ -1,7 +1,7 @@
 {
   "name": "it-writer",
   "version": "0.1.0",
-  "description": "Редактор технических статей для экосистемы «Вселенная IT» — writer.spirzen.ru",
+  "description": "Редактор технических статей для экосистемы «Spirzen» — writer.spirzen.ru",
   "license": "MIT",
   "type": "module",
   "author": "Тагиров Тимур Владиславович",

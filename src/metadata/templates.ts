@@ -26,7 +26,7 @@ const PORTAL_DEFAULTS: Record<
   },
   lab: {
     title: 'Новая лабораторная работа',
-    description: 'Практический материал лаборатории «Вселенная IT» на lab.spirzen.ru.',
+    description: 'Практический материал лаборатории «Spirzen» на lab.spirzen.ru.',
     exportPath: 'content/lab/section/article.md',
     includePlayImport: false,
   },
@@ -38,7 +38,7 @@ const PORTAL_DEFAULTS: Record<
   },
   terms: {
     title: 'Новый термин',
-    description: 'Определение термина в глоссарии «Вселенная IT» на terms.spirzen.ru.',
+    description: 'Определение термина в глоссарии «Spirzen» на terms.spirzen.ru.',
     exportPath: 'content/glossary/term.md',
     includePlayImport: false,
   },

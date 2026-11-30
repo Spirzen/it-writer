@@ -31,6 +31,7 @@ export function Toolbar({
           IT Writer
         </span>
         <span className="toolbar-sub">writer.spirzen.ru</span>
+        <a className="toolbar-universe" href="https://it-un.ru">Вселенная ИТ</a>
         {dirty && <span className="toolbar-dirty">черновик</span>}
       </div>
 

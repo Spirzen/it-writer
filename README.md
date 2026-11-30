@@ -1,6 +1,6 @@
 # IT Writer
 
-Редактор технических статей для экосистемы [«Вселенная IT»](https://spirzen.ru/).
+Редактор технических статей для экосистемы [«Spirzen»](https://spirzen.ru/).
 
 **Продакшен:** [writer.spirzen.ru](https://writer.spirzen.ru)  
 **Локально:** `http://127.0.0.1:4323`
